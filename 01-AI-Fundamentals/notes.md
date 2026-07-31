@@ -89,3 +89,9 @@ Calculate Loss
 Update Parameters
    ↓
 Repeat
+
+## My Understanding
+
+A machine does not learn by changing its code.
+
+It learns by changing millions (or billions) of parameters based on how much loss it gets after making predictions.
